@@ -1,0 +1,6 @@
+{
+    "site_name": "EduPortix",
+    "allow_registration": true,
+    "otp_expiry_minutes": 5,
+    "max_upload_mb": 100
+}

@@ -1,0 +1,42 @@
+[
+    {
+        "id": "69d78adb2d63d",
+        "student_username": "drew",
+        "title": "ERD",
+        "subject": "IM",
+        "note": "Bright evening, Sir. Here's my assignment. Thank you!",
+        "file": "Week2_Sapatan.2B_ERD.pdf|asgn_69d78adb2d36c.pdf",
+        "status": "pending",
+        "submitted_at": "2026-04-09 13:17:47"
+    },
+    {
+        "id": "69d7a94bcdf34",
+        "student_username": "sophie",
+        "title": "Caesar Cipher",
+        "subject": "Integ",
+        "note": "Bright evening Sir. Ari nako kong activity. Thanks!",
+        "file": "Sapatan_Shanyl Ann_CaesarCipherActivity.pdf|asgn_69d7a94bcd0e1.pdf",
+        "status": "pending",
+        "submitted_at": "2026-04-09 15:27:39"
+    },
+    {
+        "id": "69daeef53edac",
+        "student_username": "boom123",
+        "title": "a",
+        "subject": "ss",
+        "note": "ily",
+        "file": "",
+        "status": "pending",
+        "submitted_at": "2026-04-12 03:01:41"
+    },
+    {
+        "id": "69db182f05c7e",
+        "student_username": "ash",
+        "title": "kuan",
+        "subject": "Plattech",
+        "note": "amo na!",
+        "file": "Platform-Technologies_Module-2-BSIT.docx|asgn_69db182f04be8.docx",
+        "status": "pending",
+        "submitted_at": "2026-04-12 05:57:35"
+    }
+]

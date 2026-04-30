@@ -1,0 +1,31 @@
+{
+    "user": [
+        {
+            "fullname": "Shanyl Ann S. Sapatan",
+            "phonenumber": "aRIaWOo\/9E2yW5KnA0FkoA==",
+            "civilstatus": "TGoe5s50NdijVQLAnz3ZUw==",
+            "username": "sha sha",
+            "email": "sXiRVkpZNSmTQJqZVhCtXxBFiOb3hxiz7LS1uFOXUuw=",
+            "password": "$2y$10$Oevvrad0bypMh\/nGYOSwsOnz0tC7g4gr2lz4rllzF3D1W6xb9ddrm",
+            "role": "admin",
+            "otp_verified": true
+        },
+        {
+            "fullname": "Kent S. Lagundino",
+            "phonenumber": "6lhNGLBnt1YtwOGThya\/ug==",
+            "username": "Kent_123",
+            "email": "K9S6IyGEQts4yrSgPRfWrDJf5KNumsFxoNAgppNV\/\/0=",
+            "password": "$2y$10$D9SeKv53wdPZZgQ\/DfAiCecjNd2ePefufAZ6SO4Kv\/Nc6k1ZlDGW2",
+            "role": "admin",
+            "otp_verified": true
+        },
+        {
+            "fullname": "Kent S. Lagundino",
+            "phonenumber": "P4pK8T4G29oS0wWnnhHMgA==",
+            "username": "Kenneth_",
+            "email": "K9S6IyGEQts4yrSgPRfWrDJf5KNumsFxoNAgppNV\/\/0=",
+            "password": "$2y$10$Qw6L.bUXy9jRFbVBLtDPfubQPVHpo9QRCp944ZPO7JPZOgJehy0Aa",
+            "role": "faculty"
+        }
+    ]
+}

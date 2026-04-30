@@ -1,0 +1,38 @@
+[
+    {
+        "id": "69daecfd920c3",
+        "student_username": "drew",
+        "subject": "IM",
+        "grade": "96",
+        "remarks": "",
+        "graded_by": "macyndecator",
+        "graded_at": "2026-04-12 03:01:00"
+    },
+    {
+        "id": "69daeeeae5d91",
+        "student_username": "boom123",
+        "subject": "ss",
+        "grade": "100",
+        "remarks": "kl",
+        "graded_by": "macyndecator",
+        "graded_at": "2026-04-12 03:01:30"
+    },
+    {
+        "id": "69db184e34719",
+        "student_username": "ash",
+        "subject": "Plattech",
+        "grade": "90",
+        "remarks": "",
+        "graded_by": "aria",
+        "graded_at": "2026-04-12 05:58:06"
+    },
+    {
+        "id": "69dc608fb094e",
+        "student_username": "Frzn_",
+        "subject": "IM",
+        "grade": "96",
+        "remarks": "",
+        "graded_by": "aria",
+        "graded_at": "2026-04-13 05:18:39"
+    }
+]
